@@ -1,0 +1,9 @@
+Package: com.ceaser.topcenters
+Name: TopCenters
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: iOS 16-style corner gestures for Touch ID devices on iOS 15: swipe down from top-left for Notification Center, top-right for Control Center.
+Maintainer: ceaser
+Author: ceaser
+Section: Tweaks
+Depends: mobilesubstrate
